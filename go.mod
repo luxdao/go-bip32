@@ -1,4 +1,4 @@
-module github.com/luxfi/go-bip32
+module lux.network/go-bip32
 
 go 1.27.1
 

@@ -1,5 +1,5 @@
 {
-  "name": "@luxfi/go-bip32-docs",
+  "name": "@luxdao/go-bip32-docs",
   "version": "1.0.0",
   "private": true,
   "scripts": {
